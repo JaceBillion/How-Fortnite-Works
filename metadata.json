@@ -1,0 +1,5 @@
+{
+  "name": "Fortnite Mechanics Visualizer",
+  "description": "An interactive, visual guide to understanding the core mechanics of Fortnite, including gameplay loops, building strategies, weapon rarities, and the storm circle, powered by Gemini for real-time coaching tips.",
+  "requestFramePermissions": []
+}
